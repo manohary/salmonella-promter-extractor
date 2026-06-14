@@ -1,0 +1,8 @@
+[project]
+name = "salmonella-promoter-extractor"
+version = "0.1.0"
+description = "Extract motif-annotated 150 bp upstream promoter candidates from Salmonella CDS annotations."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,3 @@
+##gff-version 3
+toy_chromosome	example	CDS	151	210	.	+	0	ID=cds-plus;gene=plusGene;locus_tag=STY0001;product=example plus strand CDS
+toy_chromosome	example	CDS	291	350	.	-	0	ID=cds-minus;gene=minusGene;locus_tag=STY0002;product=example minus strand CDS

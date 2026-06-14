@@ -1,0 +1,5 @@
+*.py text eol=lf
+*.md text eol=lf
+*.gff text eol=lf
+*.fna text eol=lf
+*.toml text eol=lf
